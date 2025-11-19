@@ -1,2 +1,1 @@
-# chrome-capacity-helper-demo
-A lightweight local utility that uses Playwright with a Chromium engine to review synthetic records, calculate update age, and flag items for follow-up.
+A small, local-only demo that illustrates how browser-based workflows can support managing large collections of records when capacity limits or data constraints are a concern. This example uses Playwright to launch Chrome in an incognito context and runs a simple record review flow entirely on the user's machine. All data is synthetic and provided only as sample CSV.

@@ -1,0 +1,11 @@
+record_id,entry_label,last_update,age_days,flagged_for_review
+1,Alpha Resource,2023-06-10,893,yes
+2,Beta Entry,2021-09-03,1538,yes
+3,Gamma Item,2024-02-14,644,yes
+4,Delta Note,2020-11-20,1825,yes
+5,Epsilon Record,2022-12-01,1084,yes
+6,Zeta File,2025-01-05,318,no
+7,Eta Archive,2019-07-30,2304,yes
+8,Theta Doc,2024-11-01,383,yes
+9,Iota Piece,2023-11-18,732,yes
+10,Kappa Segment,2022-05-22,1277,yes
